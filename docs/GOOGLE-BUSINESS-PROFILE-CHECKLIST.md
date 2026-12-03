@@ -8,7 +8,7 @@ Use this **after** the website is live and Search Console is verified.
 > office, mailbox or unstaffed coworking address. Google may suspend the profile, and
 > it can damage trust.
 
-## Camelback Glen (Phoenix, AZ) notes
+## Camelback Glen (Phoenix, AZ — N 12th Ave) notes
 
 - **Name:** **Camelback Glen**, exactly as on the website. Register the **trade name** with the Arizona Secretary of State
   before creating the profile (if "Camelback Glen" isn't the legal name).
@@ -16,7 +16,7 @@ Use this **after** the website is live and Search Console is verified.
   name, photos and branding distinct, and don't create a second profile at this address.
 - **Business type:** **Local store / storefront**: clients visit the office during the posted
   hours. Google requires a **complete, real street address that is staffed during those hours**.
-- **Address:** **[street address, Phoenix, AZ ZIP — to be provided]**, entered exactly as on the website.
+- **Address:** **21639 N 12th Ave, Phoenix, AZ 85027**, entered exactly as on the website.
   If the office has a suite number, add it to both.
 - **Phone:** **(623) 323-6048**.
 - **Hours:** Monday–Friday, 9:00 AM – 5:00 PM.

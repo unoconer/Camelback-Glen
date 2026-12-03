@@ -8,7 +8,7 @@ Run `node build.mjs` to see what's still missing. Nothing on the site has been i
 - [x] Phone: **(623) 323-6048**
 - [x] Site URL: `https://camelback-glen.kevin-c4h.workers.dev`
 - [x] Hours: **Monday–Friday, 9:00 AM – 5:00 PM (Arizona Time (MST, no daylight saving))**, office meetings by appointment
-- [x] Business type: **storefront office** at **[street address, Phoenix, AZ ZIP — to be provided]** (Google Business Profile "Local store")
+- [x] Business type: **storefront office** at **21639 N 12th Ave, Phoenix, AZ 85027** (Google Business Profile "Local store")
 - [x] Services confirmed: plan setup, records and valuations, Form 5500-EZ preparation, ongoing
       support, Self-Directed and Solo 401(k) education, and office meetings
 - [x] Role: administrative support alongside the client's plan provider, at the sponsor's

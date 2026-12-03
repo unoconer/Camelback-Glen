@@ -40,10 +40,10 @@ export default {
      */
     locationType: 'office',
     address: {
-      streetAddress: null, // TODO: full address to be provided
+      streetAddress: '21639 N 12th Ave', // real, staffed office — add suite if any
       addressLocality: 'Phoenix',
       addressRegion: 'AZ',
-      postalCode: null,
+      postalCode: '85027',
       addressCountry: 'US',
     },
     geo: null, // real coordinates of the office only

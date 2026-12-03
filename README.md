@@ -33,7 +33,7 @@ and won't send. Setup steps: `docs/N8N-FORM-SETUP.md`.
 
 ## Office
 
-**[street address — to be provided], Phoenix, AZ** (storefront office). Phone: **(623) 323-6048**.
+**21639 N 12th Ave, Phoenix, AZ 85027** (storefront office). Phone: **(623) 323-6048**.
 
 ## Structure
 
